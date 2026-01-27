@@ -1,0 +1,1334 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "everyday tasks hub",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": [
+            "cancel",
+            "cancel that",
+            "never mind",
+            "forget it",
+            "stop that"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": [
+            "help",
+            "help me",
+            "what can you do",
+            "what can I say",
+            "how do I use this",
+            "what are my options",
+            "give me help",
+            "I need help",
+            "assist me",
+            "what commands can I use"
+          ]
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": [
+            "stop",
+            "quit",
+            "exit",
+            "close",
+            "goodbye",
+            "bye",
+            "shut up",
+            "be quiet",
+            "end",
+            "finish"
+          ]
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": [
+            "go home",
+            "home",
+            "main menu",
+            "go to main menu",
+            "start over",
+            "go back home",
+            "take me home",
+            "back to home"
+          ]
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.YesIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": []
+        },
+        {
+          "name": "StartMorningRoutineIntent",
+          "slots": [],
+          "samples": [
+            "start my morning routine",
+            "start morning routine",
+            "begin my morning routine",
+            "begin morning routine",
+            "run my morning routine",
+            "run morning routine",
+            "activate morning routine",
+            "activate my morning routine",
+            "do my morning routine",
+            "do morning routine",
+            "execute morning routine",
+            "launch morning routine",
+            "trigger morning routine",
+            "morning routine",
+            "my morning routine",
+            "good morning",
+            "good morning routine",
+            "I'm leaving",
+            "I am leaving",
+            "leaving now",
+            "heading out",
+            "I'm heading out",
+            "I am heading out",
+            "time to leave",
+            "gotta go",
+            "I gotta go",
+            "I have to go",
+            "I need to leave",
+            "start the day",
+            "begin the day",
+            "start my day",
+            "begin my day",
+            "wake up routine",
+            "wake me up",
+            "get ready",
+            "help me get ready",
+            "prepare for the day",
+            "prepare my day",
+            "ready to go",
+            "I'm ready to go",
+            "let's go",
+            "let's get going",
+            "time to get up",
+            "turn on morning mode",
+            "enable morning mode",
+            "morning mode",
+            "sunrise routine",
+            "breakfast routine",
+            "get me started",
+            "kick off the day",
+            "kick off my day"
+          ]
+        },
+        {
+          "name": "StartEveningRoutineIntent",
+          "slots": [],
+          "samples": [
+            "start my evening routine",
+            "start evening routine",
+            "begin my evening routine",
+            "begin evening routine",
+            "run my evening routine",
+            "run evening routine",
+            "activate evening routine",
+            "activate my evening routine",
+            "do my evening routine",
+            "do evening routine",
+            "evening routine",
+            "my evening routine",
+            "good night routine",
+            "good night",
+            "goodnight",
+            "night routine",
+            "bedtime routine",
+            "bedtime",
+            "time for bed",
+            "going to bed",
+            "I'm going to bed",
+            "I am going to bed",
+            "heading to bed",
+            "I'm heading to bed",
+            "wind down",
+            "wind down for the night",
+            "time to wind down",
+            "relax mode",
+            "relaxation mode",
+            "night mode",
+            "turn on night mode",
+            "enable night mode",
+            "sleep mode",
+            "prepare for sleep",
+            "get ready for bed",
+            "prepare for bed",
+            "end of day routine",
+            "end the day",
+            "finish the day",
+            "wrap up the day",
+            "sunset routine",
+            "lights out routine",
+            "shut down for the night",
+            "I'm tired",
+            "I am tired",
+            "sleepy time",
+            "time to sleep"
+          ]
+        },
+        {
+          "name": "AddGroceryItemIntent",
+          "slots": [
+            {
+              "name": "Item",
+              "type": "AMAZON.Food",
+              "samples": [
+                "{Item}",
+                "add {Item}",
+                "{Item} please",
+                "some {Item}",
+                "more {Item}",
+                "I need {Item}",
+                "get {Item}"
+              ]
+            }
+          ],
+          "samples": [
+            "add {Item}",
+            "add {Item} to my list",
+            "add {Item} to my grocery list",
+            "add {Item} to the list",
+            "add {Item} to the grocery list",
+            "add {Item} to groceries",
+            "add {Item} to my groceries",
+            "add {Item} to the shopping list",
+            "add {Item} to my shopping list",
+            "put {Item} on my list",
+            "put {Item} on the list",
+            "put {Item} on my grocery list",
+            "put {Item} on the grocery list",
+            "put {Item} on my shopping list",
+            "put {Item} on the shopping list",
+            "I need {Item}",
+            "I need to buy {Item}",
+            "I need to get {Item}",
+            "I need some {Item}",
+            "we need {Item}",
+            "we need to buy {Item}",
+            "we need to get {Item}",
+            "we need some {Item}",
+            "buy {Item}",
+            "buy some {Item}",
+            "buy me {Item}",
+            "get {Item}",
+            "get me {Item}",
+            "get some {Item}",
+            "remember {Item}",
+            "remember to buy {Item}",
+            "remember to get {Item}",
+            "don't forget {Item}",
+            "do not forget {Item}",
+            "don't forget to buy {Item}",
+            "don't forget to get {Item}",
+            "{Item}",
+            "{Item} please",
+            "can you add {Item}",
+            "could you add {Item}",
+            "please add {Item}",
+            "please add {Item} to my list",
+            "I want {Item}",
+            "I want to add {Item}",
+            "I'd like to add {Item}",
+            "I would like to add {Item}",
+            "grocery {Item}",
+            "grocery list {Item}",
+            "list {Item}",
+            "note {Item}",
+            "note down {Item}",
+            "write down {Item}",
+            "include {Item}",
+            "include {Item} on my list",
+            "more {Item}",
+            "we're out of {Item}",
+            "we are out of {Item}",
+            "I'm out of {Item}",
+            "I am out of {Item}",
+            "running low on {Item}",
+            "we're running low on {Item}",
+            "pick up {Item}",
+            "pick up some {Item}",
+            "grab {Item}",
+            "grab some {Item}"
+          ]
+        },
+        {
+          "name": "ConfirmAddItemIntent",
+          "slots": [],
+          "samples": [
+            "yes add it",
+            "yes please add it",
+            "that's right",
+            "thats right",
+            "correct",
+            "yes please",
+            "confirm",
+            "confirmed",
+            "add it",
+            "add it please",
+            "yes that's correct",
+            "yes thats correct",
+            "yeah",
+            "yep",
+            "yup",
+            "sure",
+            "sure thing",
+            "absolutely",
+            "definitely",
+            "of course",
+            "go ahead",
+            "do it",
+            "okay",
+            "ok",
+            "alright",
+            "all right",
+            "sounds good",
+            "perfect",
+            "great",
+            "yes I do",
+            "I do",
+            "please do",
+            "yes I want that",
+            "that's what I want",
+            "exactly",
+            "precisely",
+            "affirmative",
+            "positive",
+            "roger",
+            "right",
+            "that's it",
+            "that is correct",
+            "you got it",
+            "bingo"
+          ]
+        },
+        {
+          "name": "DenyAddItemIntent",
+          "slots": [],
+          "samples": [
+            "no",
+            "no thanks",
+            "no thank you",
+            "nope",
+            "nah",
+            "don't add it",
+            "do not add it",
+            "cancel",
+            "cancel that",
+            "never mind",
+            "nevermind",
+            "forget it",
+            "forget that",
+            "wrong",
+            "that's wrong",
+            "incorrect",
+            "that's incorrect",
+            "no that's wrong",
+            "not that",
+            "not that one",
+            "I don't want that",
+            "I do not want that",
+            "stop",
+            "actually no",
+            "wait no",
+            "hold on",
+            "scratch that",
+            "remove it",
+            "delete it",
+            "negative"
+          ]
+        },
+        {
+          "name": "OpenGroceryListIntent",
+          "slots": [],
+          "samples": [
+            "open my grocery list",
+            "open grocery list",
+            "open the grocery list",
+            "show my grocery list",
+            "show grocery list",
+            "show the grocery list",
+            "show me my grocery list",
+            "show me the grocery list",
+            "what's on my grocery list",
+            "what is on my grocery list",
+            "what's on my list",
+            "what is on my list",
+            "what's on the list",
+            "what is on the list",
+            "read my grocery list",
+            "read the grocery list",
+            "read my list",
+            "read the list",
+            "tell me my grocery list",
+            "tell me the grocery list",
+            "tell me what's on my list",
+            "what do I need to buy",
+            "what do I need to get",
+            "what do I need",
+            "what do we need to buy",
+            "what do we need to get",
+            "what do we need",
+            "shopping list",
+            "my shopping list",
+            "show shopping list",
+            "open shopping list",
+            "my list",
+            "the list",
+            "groceries",
+            "my groceries",
+            "show groceries",
+            "view grocery list",
+            "view my grocery list",
+            "view the list",
+            "check my list",
+            "check my grocery list",
+            "check the list",
+            "list please",
+            "grocery list please",
+            "what's for shopping",
+            "what am I buying",
+            "what are we buying",
+            "display grocery list",
+            "display my list",
+            "pull up my grocery list",
+            "pull up the list"
+          ]
+        },
+        {
+          "name": "ClearGroceryListIntent",
+          "slots": [],
+          "samples": [
+            "clear my grocery list",
+            "clear grocery list",
+            "clear the grocery list",
+            "clear my list",
+            "clear the list",
+            "delete my grocery list",
+            "delete grocery list",
+            "delete the grocery list",
+            "delete my list",
+            "delete the list",
+            "remove all items",
+            "remove all groceries",
+            "remove everything from my list",
+            "remove everything",
+            "empty my grocery list",
+            "empty the grocery list",
+            "empty my list",
+            "empty the list",
+            "erase my grocery list",
+            "erase the grocery list",
+            "erase my list",
+            "wipe my grocery list",
+            "wipe my list",
+            "start fresh",
+            "start a new list",
+            "new grocery list",
+            "reset my list",
+            "reset grocery list"
+          ]
+        },
+        {
+          "name": "RemoveGroceryItemIntent",
+          "slots": [
+            {
+              "name": "Item",
+              "type": "AMAZON.Food",
+              "samples": [
+                "{Item}",
+                "remove {Item}",
+                "delete {Item}",
+                "take off {Item}"
+              ]
+            }
+          ],
+          "samples": [
+            "remove {Item}",
+            "remove {Item} from my list",
+            "remove {Item} from my grocery list",
+            "remove {Item} from the list",
+            "delete {Item}",
+            "delete {Item} from my list",
+            "delete {Item} from my grocery list",
+            "take {Item} off my list",
+            "take {Item} off the list",
+            "take off {Item}",
+            "cross off {Item}",
+            "cross out {Item}",
+            "scratch {Item}",
+            "scratch off {Item}",
+            "I don't need {Item}",
+            "I do not need {Item}",
+            "we don't need {Item}",
+            "we do not need {Item}",
+            "forget {Item}",
+            "forget about {Item}",
+            "never mind {Item}",
+            "cancel {Item}",
+            "got {Item}",
+            "I got {Item}",
+            "already got {Item}",
+            "I already got {Item}",
+            "bought {Item}",
+            "I bought {Item}",
+            "already bought {Item}"
+          ]
+        },
+        {
+          "name": "SwitchProfileIntent",
+          "slots": [
+            {
+              "name": "Profile",
+              "type": "AMAZON.FirstName",
+              "samples": [
+                "{Profile}",
+                "call me {Profile}",
+                "I'm {Profile}",
+                "I am {Profile}",
+                "this is {Profile}",
+                "my name is {Profile}",
+                "switch to {Profile}"
+              ]
+            }
+          ],
+          "samples": [
+            "call me {Profile}",
+            "my name is {Profile}",
+            "I'm {Profile}",
+            "I am {Profile}",
+            "this is {Profile}",
+            "it's {Profile}",
+            "it is {Profile}",
+            "hey it's {Profile}",
+            "hey this is {Profile}",
+            "{Profile} here",
+            "{Profile} is here",
+            "{Profile} speaking",
+            "switch to {Profile}",
+            "switch to {Profile} profile",
+            "switch profile to {Profile}",
+            "change to {Profile}",
+            "change to {Profile} profile",
+            "change profile to {Profile}",
+            "use {Profile} profile",
+            "load {Profile} profile",
+            "log in as {Profile}",
+            "login as {Profile}",
+            "sign in as {Profile}",
+            "signin as {Profile}",
+            "set my name to {Profile}",
+            "set name to {Profile}",
+            "remember me as {Profile}",
+            "I want to be called {Profile}",
+            "please call me {Profile}",
+            "you can call me {Profile}",
+            "register me as {Profile}",
+            "register as {Profile}",
+            "set profile to {Profile}",
+            "set my profile to {Profile}",
+            "profile {Profile}",
+            "user {Profile}",
+            "I go by {Profile}",
+            "they call me {Profile}",
+            "identify as {Profile}",
+            "identify me as {Profile}",
+            "recognize me as {Profile}"
+          ]
+        },
+        {
+          "name": "OpenPrivacyDashboardIntent",
+          "slots": [],
+          "samples": [
+            "show privacy settings",
+            "open privacy settings",
+            "privacy settings",
+            "show privacy dashboard",
+            "open privacy dashboard",
+            "privacy dashboard",
+            "privacy controls",
+            "show privacy controls",
+            "my privacy",
+            "open privacy",
+            "show privacy",
+            "privacy options",
+            "data settings",
+            "show my data",
+            "manage my data",
+            "data privacy",
+            "show me privacy settings",
+            "show me privacy options",
+            "show me privacy controls",
+            "open the privacy dashboard",
+            "open the privacy settings",
+            "go to privacy",
+            "go to privacy settings",
+            "go to privacy dashboard",
+            "privacy please",
+            "what about my privacy",
+            "tell me about privacy",
+            "privacy information",
+            "my data settings",
+            "view privacy",
+            "view privacy settings",
+            "view my privacy",
+            "check privacy",
+            "check privacy settings",
+            "check my privacy",
+            "access privacy settings",
+            "access privacy controls",
+            "privacy menu",
+            "data menu",
+            "data controls",
+            "show data controls"
+          ]
+        },
+        {
+          "name": "ToggleMicrophoneIntent",
+          "slots": [
+            {
+              "name": "Status",
+              "type": "OnOffType",
+              "samples": [
+                "turn microphone {Status}",
+                "{Status}",
+                "microphone {Status}",
+                "set microphone to {Status}",
+                "switch microphone {Status}"
+              ]
+            }
+          ],
+          "samples": [
+            "turn microphone {Status}",
+            "turn the microphone {Status}",
+            "switch microphone {Status}",
+            "switch the microphone {Status}",
+            "set microphone {Status}",
+            "set the microphone {Status}",
+            "set microphone to {Status}",
+            "microphone {Status}",
+            "mic {Status}",
+            "turn mic {Status}",
+            "turn the mic {Status}",
+            "mute microphone",
+            "mute the microphone",
+            "mute mic",
+            "mute the mic",
+            "unmute microphone",
+            "unmute the microphone",
+            "unmute mic",
+            "unmute the mic",
+            "disable microphone",
+            "disable the microphone",
+            "disable mic",
+            "enable microphone",
+            "enable the microphone",
+            "enable mic",
+            "stop listening",
+            "stop the microphone",
+            "start listening",
+            "start the microphone",
+            "turn off listening",
+            "turn on listening",
+            "pause microphone",
+            "pause the microphone",
+            "resume microphone",
+            "resume the microphone",
+            "silence microphone",
+            "silence the microphone",
+            "activate microphone",
+            "deactivate microphone",
+            "microphone off",
+            "microphone on",
+            "mic off",
+            "mic on"
+          ]
+        },
+        {
+          "name": "DeleteHistoryIntent",
+          "slots": [],
+          "samples": [
+            "delete my history",
+            "delete my voice history",
+            "delete history",
+            "delete voice history",
+            "delete all history",
+            "delete all my history",
+            "clear my history",
+            "clear my voice history",
+            "clear history",
+            "clear voice history",
+            "clear all history",
+            "clear all my history",
+            "erase my history",
+            "erase my voice history",
+            "erase history",
+            "erase voice history",
+            "erase all history",
+            "remove my history",
+            "remove my voice history",
+            "remove history",
+            "remove all history",
+            "wipe my history",
+            "wipe my voice history",
+            "wipe history",
+            "wipe all history",
+            "forget my history",
+            "forget my voice history",
+            "forget what I said",
+            "forget what I've said",
+            "forget everything I said",
+            "delete what I said",
+            "delete everything I said",
+            "clear what I said",
+            "clear everything I said",
+            "remove what I said",
+            "remove everything I said",
+            "purge my history",
+            "purge history",
+            "reset my history",
+            "reset history",
+            "get rid of my history",
+            "trash my history"
+          ]
+        },
+        {
+          "name": "ToggleHistoryIntent",
+          "slots": [
+            {
+              "name": "Status",
+              "type": "OnOffType",
+              "samples": [
+                "turn history {Status}",
+                "{Status}",
+                "history {Status}",
+                "set history to {Status}"
+              ]
+            }
+          ],
+          "samples": [
+            "turn history {Status}",
+            "turn voice history {Status}",
+            "turn my history {Status}",
+            "switch history {Status}",
+            "switch voice history {Status}",
+            "set history {Status}",
+            "set history to {Status}",
+            "history {Status}",
+            "voice history {Status}",
+            "enable history",
+            "enable voice history",
+            "enable my history",
+            "disable history",
+            "disable voice history",
+            "disable my history",
+            "start recording history",
+            "start recording",
+            "stop recording history",
+            "stop recording",
+            "start saving history",
+            "stop saving history",
+            "begin recording",
+            "end recording",
+            "turn on history recording",
+            "turn off history recording",
+            "activate history",
+            "deactivate history",
+            "pause history",
+            "resume history"
+          ]
+        },
+        {
+          "name": "ControlLightsIntent",
+          "slots": [
+            {
+              "name": "Status",
+              "type": "OnOffType",
+              "samples": [
+                "turn lights {Status}",
+                "{Status}",
+                "lights {Status}",
+                "set lights to {Status}"
+              ]
+            },
+            {
+              "name": "Room",
+              "type": "RoomType",
+              "samples": [
+                "{Room} lights",
+                "the {Room} lights",
+                "lights in {Room}",
+                "lights in the {Room}"
+              ]
+            }
+          ],
+          "samples": [
+            "turn lights {Status}",
+            "turn the lights {Status}",
+            "turn {Status} the lights",
+            "switch lights {Status}",
+            "switch the lights {Status}",
+            "lights {Status}",
+            "set lights {Status}",
+            "set the lights {Status}",
+            "turn {Room} lights {Status}",
+            "turn the {Room} lights {Status}",
+            "turn {Status} {Room} lights",
+            "turn {Status} the {Room} lights",
+            "{Room} lights {Status}",
+            "set {Room} lights {Status}",
+            "lights {Status} in {Room}",
+            "lights {Status} in the {Room}",
+            "turn on lights",
+            "turn off lights",
+            "lights on",
+            "lights off",
+            "all lights on",
+            "all lights off",
+            "turn on all lights",
+            "turn off all lights",
+            "illuminate",
+            "brighten",
+            "darken",
+            "dim the lights",
+            "brighten the lights"
+          ]
+        },
+        {
+          "name": "SetThermostatIntent",
+          "slots": [
+            {
+              "name": "Temperature",
+              "type": "AMAZON.NUMBER",
+              "samples": [
+                "{Temperature}",
+                "{Temperature} degrees",
+                "to {Temperature}",
+                "to {Temperature} degrees"
+              ]
+            }
+          ],
+          "samples": [
+            "set temperature to {Temperature}",
+            "set the temperature to {Temperature}",
+            "set thermostat to {Temperature}",
+            "set the thermostat to {Temperature}",
+            "change temperature to {Temperature}",
+            "change the temperature to {Temperature}",
+            "make it {Temperature} degrees",
+            "make it {Temperature}",
+            "turn temperature to {Temperature}",
+            "{Temperature} degrees please",
+            "I want it {Temperature} degrees",
+            "set it to {Temperature}",
+            "set it to {Temperature} degrees",
+            "temperature {Temperature}",
+            "thermostat {Temperature}",
+            "adjust temperature to {Temperature}",
+            "adjust thermostat to {Temperature}"
+          ]
+        },
+        {
+          "name": "CheckStatusIntent",
+          "slots": [],
+          "samples": [
+            "what's the status",
+            "what is the status",
+            "status",
+            "give me status",
+            "show status",
+            "check status",
+            "how's everything",
+            "how is everything",
+            "what's going on",
+            "what is going on",
+            "system status",
+            "hub status",
+            "what's happening",
+            "what is happening",
+            "current status",
+            "show me the status",
+            "tell me the status",
+            "status check",
+            "status report",
+            "report status",
+            "give me a status report"
+          ]
+        },
+        {
+          "name": "MedicationReminderIntent",
+          "slots": [],
+          "samples": [
+            "check my medications",
+            "check my medicine",
+            "check my meds",
+            "medication reminder",
+            "medicine reminder",
+            "what medications do I need",
+            "what medicine do I need",
+            "what meds do I need",
+            "show my medications",
+            "show my medicine",
+            "show my meds",
+            "medication status",
+            "medicine status",
+            "did I take my medication",
+            "did I take my medicine",
+            "did I take my meds",
+            "have I taken my medication",
+            "have I taken my medicine",
+            "have I taken my meds",
+            "my medications",
+            "my medicine",
+            "my meds",
+            "pill reminder",
+            "pill check",
+            "check my pills",
+            "show my pills",
+            "I took my medication",
+            "I took my medicine",
+            "I took my meds",
+            "I took my pills",
+            "mark medication as taken",
+            "mark medicine as taken",
+            "mark meds as taken",
+            "medication taken",
+            "medicine taken",
+            "meds taken",
+            "confirm medication",
+            "confirm medicine",
+            "when is my next medication",
+            "when is my next medicine",
+            "when should I take my medication",
+            "when should I take my medicine",
+            "remind me about medication",
+            "remind me about medicine",
+            "remind me about my meds",
+            "set medication reminder",
+            "set medicine reminder",
+            "open medication tracker",
+            "open medicine tracker",
+            "vitamin check",
+            "vitamins",
+            "check my vitamins",
+            "show my vitamins"
+          ]
+        },
+        {
+          "name": "ShowPrivacyIntent",
+          "slots": [],
+          "samples": [
+            "show privacy",
+            "show privacy settings",
+            "show my privacy settings",
+            "privacy settings",
+            "privacy dashboard",
+            "open privacy dashboard",
+            "open privacy",
+            "privacy controls",
+            "show privacy controls",
+            "my privacy",
+            "check privacy",
+            "check my privacy",
+            "view privacy",
+            "view privacy settings",
+            "privacy options",
+            "show privacy options",
+            "data privacy",
+            "show data privacy",
+            "privacy status",
+            "what's my privacy status",
+            "what is my privacy status",
+            "how private am I",
+            "am I being recorded",
+            "are you recording me",
+            "is the microphone on",
+            "microphone status",
+            "check microphone",
+            "is voice history on",
+            "check voice history",
+            "show security",
+            "security settings",
+            "my data",
+            "show my data",
+            "data settings",
+            "show data settings"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "ProfileType",
+          "values": [
+            {
+              "name": {
+                "value": "mom",
+                "synonyms": ["mother", "mommy", "mama", "mum", "mummy", "ma"]
+              }
+            },
+            {
+              "name": {
+                "value": "dad",
+                "synonyms": ["father", "daddy", "papa", "pa", "pop", "pops"]
+              }
+            },
+            {
+              "name": {
+                "value": "student",
+                "synonyms": ["kid", "child", "son", "daughter", "junior", "kiddo"]
+              }
+            },
+            {
+              "name": {
+                "value": "grandma",
+                "synonyms": ["grandmother", "granny", "nana", "nan", "grandmom", "gram"]
+              }
+            },
+            {
+              "name": {
+                "value": "grandpa",
+                "synonyms": ["grandfather", "gramps", "grandad", "granddad", "pap", "pawpaw"]
+              }
+            },
+            {
+              "name": {
+                "value": "guest",
+                "synonyms": ["visitor", "friend", "company"]
+              }
+            }
+          ]
+        },
+        {
+          "name": "OnOffType",
+          "values": [
+            {
+              "name": {
+                "value": "on",
+                "synonyms": ["enable", "activate", "start", "resume", "begin", "unmute", "open"]
+              }
+            },
+            {
+              "name": {
+                "value": "off",
+                "synonyms": ["disable", "deactivate", "stop", "pause", "end", "mute", "close"]
+              }
+            }
+          ]
+        },
+        {
+          "name": "RoomType",
+          "values": [
+            {
+              "name": {
+                "value": "living room",
+                "synonyms": ["lounge", "family room", "front room", "sitting room", "main room"]
+              }
+            },
+            {
+              "name": {
+                "value": "bedroom",
+                "synonyms": ["bed room", "sleeping room", "master bedroom", "master"]
+              }
+            },
+            {
+              "name": {
+                "value": "kitchen",
+                "synonyms": ["cook room", "cooking area"]
+              }
+            },
+            {
+              "name": {
+                "value": "bathroom",
+                "synonyms": ["bath room", "restroom", "washroom", "toilet"]
+              }
+            },
+            {
+              "name": {
+                "value": "dining room",
+                "synonyms": ["dining area", "eating area"]
+              }
+            },
+            {
+              "name": {
+                "value": "garage",
+                "synonyms": ["car port", "carport"]
+              }
+            },
+            {
+              "name": {
+                "value": "office",
+                "synonyms": ["study", "home office", "work room", "den"]
+              }
+            },
+            {
+              "name": {
+                "value": "hallway",
+                "synonyms": ["hall", "corridor", "entrance", "entryway", "foyer"]
+              }
+            },
+            {
+              "name": {
+                "value": "basement",
+                "synonyms": ["cellar", "downstairs"]
+              }
+            },
+            {
+              "name": {
+                "value": "attic",
+                "synonyms": ["loft", "upstairs"]
+              }
+            },
+            {
+              "name": {
+                "value": "porch",
+                "synonyms": ["patio", "deck", "veranda", "front porch", "back porch"]
+              }
+            },
+            {
+              "name": {
+                "value": "kids room",
+                "synonyms": ["children's room", "child's room", "kid's bedroom", "nursery"]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "dialog": {
+      "intents": [
+        {
+          "name": "AddGroceryItemIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "Item",
+              "type": "AMAZON.Food",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.Item"
+              }
+            }
+          ]
+        },
+        {
+          "name": "RemoveGroceryItemIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "Item",
+              "type": "AMAZON.Food",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.RemoveItem"
+              }
+            }
+          ]
+        },
+        {
+          "name": "SwitchProfileIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "Profile",
+              "type": "AMAZON.FirstName",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.Profile"
+              }
+            }
+          ]
+        },
+        {
+          "name": "ToggleMicrophoneIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "Status",
+              "type": "OnOffType",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.Status"
+              }
+            }
+          ]
+        },
+        {
+          "name": "ToggleHistoryIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "Status",
+              "type": "OnOffType",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.HistoryStatus"
+              }
+            }
+          ]
+        },
+        {
+          "name": "ControlLightsIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "Status",
+              "type": "OnOffType",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.LightStatus"
+              }
+            },
+            {
+              "name": "Room",
+              "type": "RoomType",
+              "confirmationRequired": false,
+              "elicitationRequired": false,
+              "prompts": {}
+            }
+          ]
+        },
+        {
+          "name": "SetThermostatIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "Temperature",
+              "type": "AMAZON.NUMBER",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.Temperature"
+              }
+            }
+          ]
+        }
+      ],
+      "delegationStrategy": "ALWAYS"
+    },
+    "prompts": [
+      {
+        "id": "Elicit.Slot.Item",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "What item would you like to add to your grocery list?"
+          },
+          {
+            "type": "PlainText",
+            "value": "What should I add to your list?"
+          },
+          {
+            "type": "PlainText",
+            "value": "What do you need to buy?"
+          }
+        ]
+      },
+      {
+        "id": "Elicit.Slot.RemoveItem",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "What item would you like to remove from your grocery list?"
+          },
+          {
+            "type": "PlainText",
+            "value": "Which item should I take off your list?"
+          }
+        ]
+      },
+      {
+        "id": "Elicit.Slot.Profile",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "What should I call you?"
+          },
+          {
+            "type": "PlainText",
+            "value": "What's your name?"
+          },
+          {
+            "type": "PlainText",
+            "value": "Who is this?"
+          }
+        ]
+      },
+      {
+        "id": "Elicit.Slot.Status",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "Would you like to turn the microphone on or off?"
+          },
+          {
+            "type": "PlainText",
+            "value": "Should I enable or disable the microphone?"
+          }
+        ]
+      },
+      {
+        "id": "Elicit.Slot.HistoryStatus",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "Would you like to turn voice history on or off?"
+          },
+          {
+            "type": "PlainText",
+            "value": "Should I enable or disable voice history recording?"
+          }
+        ]
+      },
+      {
+        "id": "Elicit.Slot.LightStatus",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "Would you like to turn the lights on or off?"
+          },
+          {
+            "type": "PlainText",
+            "value": "Should I turn the lights on or off?"
+          }
+        ]
+      },
+      {
+        "id": "Elicit.Slot.Temperature",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "What temperature would you like?"
+          },
+          {
+            "type": "PlainText",
+            "value": "What should I set the thermostat to?"
+          }
+        ]
+      }
+    ]
+  }
+}
